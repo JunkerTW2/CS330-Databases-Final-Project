@@ -25,8 +25,6 @@ This project satisfies all CS330 course requirements:
   * `002_seed_data.sql`: Seeds verified linear algebra topics, categories, and prerequisite relationships.
 * `Data.sql` & `Linear Algebra Schema.sql`: Original reference SQL scripts.
 * `Selects.sql`: The complete suite of 12 verified test queries.
-* `final_exam_prep.md`: Detailed diagrams, one-line weekly summaries, and the 1-page SQL showcase script for the CS330 Final Exam.
-* `sql_mistakes_tracker.md`: Learning log tracking common SQL traps, debugging checklists, and exam self-check rules.
 * `README.md`: This file.
 
 ---
